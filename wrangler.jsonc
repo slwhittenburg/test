@@ -1,0 +1,13 @@
+{
+  "name": "test",
+  "compatibility_date": "2026-12-24",
+  "assets": {
+    "directory": "./public"
+  },
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  }
+}

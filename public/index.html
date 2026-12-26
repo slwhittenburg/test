@@ -22,10 +22,9 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Header -->
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="FARTHER Institute home">
+      <a href="index.html" class="brand" aria-label="FARTHER Institute home">
         <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
           <circle cx="24" cy="24" r="22" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.5" />
           <circle cx="24" cy="24" r="18" fill="#466c55" fill-opacity="0.22" />
@@ -40,12 +39,13 @@
 
       <nav aria-label="Primary navigation">
         <ul class="nav-links">
-          <li><a href="#mission">Mission</a></li>
-          <li><a href="#technologies">Technologies</a></li>
-          <li><a href="#ridr">RIDR Initiative</a></li>
-          <li><a href="#partners">Partners</a></li>
-          <li><a href="#updates">Updates</a></li>
-          <li><a href="#contact" class="nav-cta">Contact Us</a></li>
+          <li><a href="index.html" class="is-active" aria-current="page">Home</a></li>
+          <li><a href="mission.html">Mission</a></li>
+          <li><a href="technologies.html">Technologies</a></li>
+          <li><a href="ridr.html">RIDR Initiative</a></li>
+          <li><a href="partners.html">Partners</a></li>
+          <li><a href="updates.html">Updates</a></li>
+          <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
         </ul>
       </nav>
 
@@ -68,17 +68,17 @@
 
   <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
     <ul>
-      <li><a href="#mission">Mission &amp; Vision</a></li>
-      <li><a href="#technologies">Technology Areas</a></li>
-      <li><a href="#ridr">RIDR Initiative</a></li>
-      <li><a href="#partners">Regional Partners</a></li>
-      <li><a href="#updates">Updates &amp; News</a></li>
-      <li><a href="#contact">Contact Us</a></li>
+      <li><a href="index.html" class="is-active" aria-current="page">Home</a></li>
+      <li><a href="mission.html">Mission</a></li>
+      <li><a href="technologies.html">Technologies</a></li>
+      <li><a href="ridr.html">RIDR Initiative</a></li>
+      <li><a href="partners.html">Partners</a></li>
+      <li><a href="updates.html">Updates</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
     </ul>
   </div>
 
   <main>
-    <!-- Hero Section -->
     <section class="hero" aria-labelledby="hero-heading">
       <div class="hero-bg" role="img" aria-label="Montana forest and rangeland mountain valley"></div>
       <div class="hero-scrim" aria-hidden="true"></div>
@@ -93,8 +93,7 @@
 
       <div class="container hero-content">
         <div class="eyebrow-pill">
-          <span class="eyebrow-dot" aria-hidden="true"></span>
-          Missoula, Montana · University of Montana Affiliated Entity
+          Missoula, Montana — University of Montana Affiliated Entity
         </div>
         <p class="hero-acronym">Forest and Rangeland Technology Hub for Economic Resilience</p>
         <h1 id="hero-heading">A Societal Incubator in Disaster and Economic Resilience</h1>
@@ -104,13 +103,13 @@
           into durable enterprises and disaster resilience.
         </p>
         <div class="hero-actions">
-          <a href="#mission" class="btn btn-primary">
+          <a href="mission.html" class="btn btn-primary">
             Explore Our Mission
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
             </svg>
           </a>
-          <a href="#contact" class="btn btn-outline-light">Partner With FARTHER</a>
+          <a href="contact.html" class="btn btn-outline-light">Partner With FARTHER</a>
         </div>
       </div>
 
@@ -122,7 +121,7 @@
           </div>
           <div class="metric-item">
             <div class="metric-value">5 States</div>
-            <div class="metric-label">RIDR Drought Network (MT · WY · ND · SD · NE)</div>
+            <div class="metric-label">RIDR Drought Network (MT, WY, ND, SD, NE)</div>
           </div>
           <div class="metric-item">
             <div class="metric-value">$15M</div>
@@ -136,494 +135,89 @@
       </div>
     </section>
 
-    <!-- Vision & Societal Incubator Model -->
-    <section class="section" id="mission" aria-labelledby="mission-heading">
+    <section class="section" aria-labelledby="explore-heading">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow">Our Vision &amp; Model</span>
-          <h2 class="section-title" id="mission-heading">
-            Driving Regional Vitality Through Community Expertise
-          </h2>
-        </div>
-
-        <div class="mission-grid">
-          <div>
-            <blockquote class="mission-statement">
-              &ldquo;The FARTHER Institute is a Missoula, MT based non-profit serving as a societal
-              incubator supporting forest and rangeland community efforts in the region.&rdquo;
-            </blockquote>
-            <p class="mission-body">
-              As a societal incubator, our mission is to drive economic vitality in fields related to
-              forests and rangelands—including natural disaster prevention and mitigation such as
-              floods, drought, and fire.
-            </p>
-            <p class="mission-body">
-              We accomplish this mission by supporting the efforts and goals of individuals in the
-              community who desire to use their expertise in these fields to support themselves and
-              their neighbors. That support is powered by a shared network of expertise, tools, and
-              resources that helps local leaders build enduring organizations and bring use-inspired
-              research to market.
-            </p>
-            <div class="mission-badges" aria-label="Core resilience domains">
-              <span class="tag-chip">Wildfire Mitigation</span>
-              <span class="tag-chip">Drought Resiliency</span>
-              <span class="tag-chip">Flood Prevention</span>
-              <span class="tag-chip">Restoration Economy</span>
-            </div>
-          </div>
-
-          <div class="pillars-stack">
-            <article class="pillar-card">
-              <div class="pillar-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M3 21h18" /><path d="M5 21V7l8-4v18" /><path d="M19 21V11l-6-4" /><path d="M9 9h.01" /><path d="M9 13h.01" /><path d="M9 17h.01" />
-                </svg>
-              </div>
-              <div>
-                <h3>Small Business &amp; Non-Profit Creation</h3>
-                <p>
-                  Shared mentorship, operational infrastructure, and networks enabling individuals
-                  and community groups to establish small businesses and non-profits.
-                </p>
-              </div>
-            </article>
-
-            <article class="pillar-card">
-              <div class="pillar-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><polyline points="14 2 14 8 20 8" /><path d="m9 15 2 2 4-4" />
-                </svg>
-              </div>
-              <div>
-                <h3>Government Contracting Readiness</h3>
-                <p>
-                  Equipping local practitioners and emerging organizations with the guidance and
-                  shared tools needed to compete for and secure government contracts.
-                </p>
-              </div>
-            </article>
-
-            <article class="pillar-card">
-              <div class="pillar-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" />
-                </svg>
-              </div>
-              <div>
-                <h3>Grant Competitiveness &amp; Stewardship</h3>
-                <p>
-                  Supporting community teams to compete for, administer, and deliver on private,
-                  state, and federal grants with institutional rigor.
-                </p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Technology Focus Areas -->
-    <section class="section section-alt" id="technologies" aria-labelledby="tech-heading">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Use-Inspired Research &amp; Technologies</span>
-          <h2 class="section-title" id="tech-heading">
-            Meeting the Challenge of Wildfire, Drought, and Flooding
+          <span class="section-eyebrow">Explore the Institute</span>
+          <h2 class="section-title" id="explore-heading">
+            Connecting Research, Technology, and Rural Communities
           </h2>
           <p class="section-subtitle">
-            FARTHER advances precision technologies and nature-based innovations across five key
-            technology areas to strengthen rural landscapes and economies.
+            Browse our mission, focus technologies, multi-state NSF drought resiliency initiative,
+            regional partner network, and latest announcements.
           </p>
         </div>
 
-        <div class="tech-grid">
-          <article class="tech-card">
-            <div class="tech-number">
-              <span>AREA 01</span>
-              <span>RESILIENCE</span>
-            </div>
-            <div class="tech-icon-wrap" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /><path d="m9 12 2 2 4-4" />
-              </svg>
-            </div>
-            <h3>Disaster Risk &amp; Resilience</h3>
+        <div class="overview-grid">
+          <a href="mission.html" class="overview-card">
+            <span class="overview-kicker">01 / Vision &amp; Model</span>
+            <h3>Mission</h3>
             <p>
-              Translating predictive modeling, risk analytics, and community-informed planning into
-              practical tools for wildfire, drought, and flood prevention and mitigation.
+              Learn how FARTHER operates as a Missoula-based societal incubator helping local
+              experts launch ventures, win government contracts, and manage grants.
             </p>
-          </article>
-
-          <article class="tech-card">
-            <div class="tech-number">
-              <span>AREA 02</span>
-              <span>SENSING &amp; DATA</span>
-            </div>
-            <div class="tech-icon-wrap" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9" /><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5" /><circle cx="12" cy="12" r="2" /><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5" /><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19" />
-              </svg>
-            </div>
-            <h3>Remote Sensing &amp; Autonomous Systems</h3>
-            <p>
-              Connecting satellite and aerial sensing, in-situ environmental sensor networks, data
-              science, and machine learning directly to operational land-management workflows.
-            </p>
-          </article>
-
-          <article class="tech-card">
-            <div class="tech-number">
-              <span>AREA 03</span>
-              <span>ECOSYSTEMS</span>
-            </div>
-            <div class="tech-icon-wrap" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z" /><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
-              </svg>
-            </div>
-            <h3>Nature-Based Solutions</h3>
-            <p>
-              Co-creating restoration-economy products, stewardship tools, and sustainable land
-              practices that protect watershed health while generating durable rural livelihoods.
-            </p>
-          </article>
-        </div>
-
-        <div class="tech-note">
-          <span>
-            These three published pillars anchor FARTHER&rsquo;s five-area technology portfolio in
-            forest and rangeland resilience.
-          </span>
-          <a href="https://farther.org/technologies" target="_blank" rel="noopener noreferrer" class="text-link">
-            View Technologies on farther.org
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M7 17 17 7" /><path d="M7 7h10v10" />
-            </svg>
+            <span class="overview-link">Open Mission page →</span>
           </a>
-        </div>
-      </div>
-    </section>
 
-    <!-- Featured Initiative: RIDR -->
-    <section class="section section-dark" id="ridr" aria-labelledby="ridr-heading">
-      <svg class="ridr-bg-pattern" viewBox="0 0 1440 600" preserveAspectRatio="none" aria-hidden="true">
-        <g fill="none" stroke="#ffffff" stroke-width="1">
-          <path d="M0 120 Q 360 40 720 140 T 1440 100" />
-          <path d="M0 240 Q 360 160 720 260 T 1440 220" />
-          <path d="M0 360 Q 360 280 720 380 T 1440 340" />
-          <path d="M0 480 Q 360 400 720 500 T 1440 460" />
-        </g>
-      </svg>
-
-      <div class="container ridr-grid">
-        <div>
-          <span class="section-eyebrow">Featured Initiative · NSF R2I2 Award</span>
-          <h2 class="section-title" id="ridr-heading">
-            Northern Great Plains Regional Incubator for Drought Resiliency (RIDR)
-          </h2>
-          <p class="section-subtitle">
-            Integrating big data from remote sensing, predictive modeling, in-situ sensor networks
-            (including UMRB Mesonets), data science, and machine learning directly into the
-            operational workflows of agricultural and resource management entities—delivering
-            monitoring, forecasting, and real-time decision-making tools across five states.
-          </p>
-
-          <div class="state-pills" aria-label="Five states served by RIDR">
-            <span class="state-pill">MT · Montana</span>
-            <span class="state-pill">WY · Wyoming</span>
-            <span class="state-pill">ND · North Dakota</span>
-            <span class="state-pill">SD · South Dakota</span>
-            <span class="state-pill">NE · Nebraska</span>
-          </div>
-
-          <a href="#contact" class="btn btn-primary">Connect With the RIDR Team</a>
-        </div>
-
-        <aside class="ridr-panel" aria-label="RIDR program facts and leadership">
-          <div class="ridr-stats">
-            <div>
-              <div class="ridr-stat-val">$500K</div>
-              <div class="ridr-stat-lbl">2-Year Phase 1 NSF R2I2 Planning Grant</div>
-            </div>
-            <div>
-              <div class="ridr-stat-val">$15M</div>
-              <div class="ridr-stat-lbl">Target Phase 2 NSF Proposal (2027)</div>
-            </div>
-          </div>
-
-          <div class="ridr-leadership">
-            <h4>Project Leadership</h4>
-            <div class="leader-row">
-              <div class="leader-name">Dr. Kelsey Jencso — Principal Investigator (PI)</div>
-              <div class="leader-role">
-                Montana State Climatologist &amp; W.A. Franke Endowed Chair of Hydrology, University
-                of Montana
-              </div>
-            </div>
-            <div class="leader-row">
-              <div class="leader-name">Dr. Scott Whittenburg — Co-Principal Investigator</div>
-              <div class="leader-role">FARTHER Institute, Missoula, Montana</div>
-            </div>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- Partner Network -->
-    <section class="section" id="partners" aria-labelledby="partners-heading">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Regional Collaboration</span>
-          <h2 class="section-title" id="partners-heading">
-            An Inclusive Network Bridging Research and Market Impact
-          </h2>
-          <p class="section-subtitle">
-            FARTHER convenes cross-sector partners to co-create products, tools, and services for
-            the restoration economy—ensuring use-inspired research reaches communities on the ground.
-          </p>
-        </div>
-
-        <div class="partners-grid">
-          <article class="partner-card">
-            <div class="partner-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M22 10v6M2 10l10-5 10 5-10 5z" /><path d="M6 12v5c3 3 9 3 12 0v-5" />
-              </svg>
-            </div>
-            <h3>Research Universities</h3>
-            <p>Anchored by a formal MOU affiliation with the University of Montana and regional research leaders.</p>
-          </article>
-
-          <article class="partner-card">
-            <div class="partner-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="10" /><path d="M2 12h20" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-              </svg>
-            </div>
-            <h3>Tribal Partners</h3>
-            <p>Collaborating with tribal nations and stewardship leaders across forest and rangeland landscapes.</p>
-          </article>
-
-          <article class="partner-card">
-            <div class="partner-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 21h18" /><path d="M4 10h16" /><path d="M12 3 4 10h16L12 3z" /><path d="M6 10v11" /><path d="M10 10v11" /><path d="M14 10v11" /><path d="M18 10v11" />
-              </svg>
-            </div>
-            <h3>Federal &amp; State Agencies</h3>
-            <p>Aligning monitoring, forecasting, and operational workflows with land management agencies.</p>
-          </article>
-
-          <article class="partner-card">
-            <div class="partner-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="7" width="20" height="14" rx="2" /><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
-              </svg>
-            </div>
-            <h3>Business &amp; Industry</h3>
-            <p>Co-creating commercial products, tools, and services for the restoration economy.</p>
-          </article>
-
-          <article class="partner-card">
-            <div class="partner-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M23 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" />
-              </svg>
-            </div>
-            <h3>Workforce &amp; Economic Groups</h3>
-            <p>Growing skilled local capacity and economic opportunity across rural Montana and Idaho.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Latest Updates & Blog -->
-    <section class="section section-alt" id="updates" aria-labelledby="updates-heading">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Updates &amp; Announcements</span>
-          <h2 class="section-title" id="updates-heading">Latest From the FARTHER Institute</h2>
-          <p class="section-subtitle">
-            Milestones, regional affiliations, and federally backed research initiatives.
-          </p>
-        </div>
-
-        <div class="updates-grid">
-          <article class="update-card">
-            <div class="update-meta">
-              <span class="update-tag">Affiliation</span>
-              <time class="update-date" datetime="2026-08-10">Aug 10, 2026</time>
-            </div>
-            <h3>UM and FARTHER Institute Affiliation</h3>
+          <a href="technologies.html" class="overview-card">
+            <span class="overview-kicker">02 / Use-Inspired Research</span>
+            <h3>Technologies</h3>
             <p>
-              FARTHER Institute and the University of Montana signed an MOU formally designating the
-              institute as an affiliated entity—strengthening collaborative pathways between campus
-              research and community resilience.
+              Explore our focus areas across Disaster Risk &amp; Resilience, Remote Sensing &amp;
+              Autonomous Systems, and Nature-Based Solutions.
             </p>
-            <div class="update-actions">
-              <button type="button" class="read-more-btn" data-update-id="um-affiliation">
-                Read summary
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-                  <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
-                </svg>
-              </button>
-              <a
-                href="https://farther.org/f/um-and-farther-institute-affiliation"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="ext-link"
-              >
-                Original post ↗
-              </a>
-            </div>
-          </article>
+            <span class="overview-link">Open Technologies page →</span>
+          </a>
 
-          <article class="update-card">
-            <div class="update-meta">
-              <span class="update-tag">Network</span>
-              <time class="update-date" datetime="2025-11-01">Nov 1, 2025</time>
-            </div>
-            <h3>Partnerships</h3>
+          <a href="ridr.html" class="overview-card">
+            <span class="overview-kicker">03 / NSF R2I2 Award</span>
+            <h3>RIDR Initiative</h3>
             <p>
-              Building a connected, inclusive network spanning universities, tribes, land management
-              agencies, industry, and economic development groups to move restoration-economy
-              innovations into the market.
+              Discover the 5-state Northern Great Plains Regional Incubator for Drought Resiliency
+              led with the University of Montana.
             </p>
-            <div class="update-actions">
-              <button type="button" class="read-more-btn" data-update-id="partnerships">
-                Read summary
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-                  <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
-                </svg>
-              </button>
-              <a
-                href="https://farther.org/f/partnerships"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="ext-link"
-              >
-                Original post ↗
-              </a>
-            </div>
-          </article>
+            <span class="overview-link">Open RIDR Initiative page →</span>
+          </a>
 
-          <article class="update-card">
-            <div class="update-meta">
-              <span class="update-tag">NSF Award</span>
-              <time class="update-date" datetime="2025-08-27">Aug 27, 2025</time>
-            </div>
-            <h3>FARTHER Part of NSF R2I2 Development Award</h3>
+          <a href="partners.html" class="overview-card">
+            <span class="overview-kicker">04 / Regional Network</span>
+            <h3>Partners</h3>
             <p>
-              Launching the 5-state Northern Great Plains Regional Incubator for Drought Resiliency
-              (RIDR) with a 2-year, $500k NSF planning grant ahead of a targeted $15M Phase 2
-              proposal in 2027.
+              See how FARTHER collaborates with universities, tribal partners, federal and state
+              agencies, industry, and economic groups.
             </p>
-            <div class="update-actions">
-              <button type="button" class="read-more-btn" data-update-id="nsf-r2i2">
-                Read summary
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-                  <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
-                </svg>
-              </button>
-              <a
-                href="https://farther.org/f/farther-part-of-nsf-r212-development-award"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="ext-link"
-              >
-                Original post ↗
-              </a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
+            <span class="overview-link">Open Partners page →</span>
+          </a>
 
-    <!-- Contact Section -->
-    <section class="section" id="contact" aria-labelledby="contact-heading">
-      <div class="container">
-        <div class="contact-card">
-          <div class="contact-left">
-            <span class="section-eyebrow">Get In Touch</span>
-            <h2 class="section-title" id="contact-heading">
-              Build Resilience With the FARTHER Network
-            </h2>
-            <p class="section-subtitle">
-              Whether you are a community practitioner launching a forest or rangeland enterprise,
-              a researcher advancing use-inspired technology, or a tribal, agency, or industry
-              partner—we welcome the conversation.
+          <a href="updates.html" class="overview-card">
+            <span class="overview-kicker">05 / News &amp; Milestones</span>
+            <h3>Updates</h3>
+            <p>
+              Read announcements on our University of Montana MOU affiliation, partnership network,
+              and NSF R2I2 Development Award.
             </p>
+            <span class="overview-link">Open Updates page →</span>
+          </a>
 
-            <div class="contact-actions">
-              <a href="mailto:scott@FARTHER.org?subject=FARTHER%20Institute%20Inquiry" class="btn btn-dark">
-                Email scott@FARTHER.org
-              </a>
-              <button type="button" class="btn btn-ghost" id="copyEmailBtn">
-                Copy Email Address
-              </button>
-            </div>
-            <div class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></div>
-          </div>
-
-          <div class="contact-right">
-            <ul class="contact-list">
-              <li class="contact-row">
-                <span class="contact-row-icon" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" />
-                  </svg>
-                </span>
-                <div>
-                  <div class="contact-label">Mailing Address</div>
-                  <div class="contact-value">
-                    FARTHER<br />
-                    1121 E Broadway BOX #2<br />
-                    Missoula, MT 59802
-                  </div>
-                </div>
-              </li>
-
-              <li class="contact-row">
-                <span class="contact-row-icon" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 7-10 6L2 7" />
-                  </svg>
-                </span>
-                <div>
-                  <div class="contact-label">Direct Contact</div>
-                  <div class="contact-value">
-                    Dr. Scott Whittenburg<br />
-                    <a href="mailto:scott@FARTHER.org">scott@FARTHER.org</a>
-                  </div>
-                </div>
-              </li>
-
-              <li class="contact-row">
-                <span class="contact-row-icon" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="12" cy="12" r="10" /><line x1="2" y1="12" x2="22" y2="12" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-                  </svg>
-                </span>
-                <div>
-                  <div class="contact-label">Official Site</div>
-                  <div class="contact-value">
-                    <a href="https://farther.org/" target="_blank" rel="noopener noreferrer">farther.org</a>
-                  </div>
-                </div>
-              </li>
-            </ul>
-          </div>
+          <a href="contact.html" class="overview-card">
+            <span class="overview-kicker">06 / Collaborate</span>
+            <h3>Contact Us</h3>
+            <p>
+              Connect directly with Dr. Scott Whittenburg and the FARTHER Institute team in
+              Missoula, Montana.
+            </p>
+            <span class="overview-link">Open Contact page →</span>
+          </a>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-top">
         <div>
-          <a href="#top" class="brand">
+          <a href="index.html" class="brand">
             <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
               <circle cx="24" cy="24" r="22" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.5" />
               <circle cx="24" cy="24" r="18" fill="#466c55" fill-opacity="0.22" />
@@ -642,50 +236,22 @@
         </div>
 
         <ul class="footer-nav" aria-label="Footer navigation">
-          <li><a href="#mission">Mission</a></li>
-          <li><a href="#technologies">Technologies</a></li>
-          <li><a href="#ridr">RIDR Initiative</a></li>
-          <li><a href="#partners">Partners</a></li>
-          <li><a href="#updates">Updates</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="mission.html">Mission</a></li>
+          <li><a href="technologies.html">Technologies</a></li>
+          <li><a href="ridr.html">RIDR Initiative</a></li>
+          <li><a href="partners.html">Partners</a></li>
+          <li><a href="updates.html">Updates</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
 
       <div class="footer-bottom">
         <span>Copyright &copy; 2026 FARTHER Institute. All Rights Reserved.</span>
-        <span>Missoula, MT · 1121 E Broadway BOX #2</span>
+        <span>Missoula, MT — 1121 E Broadway BOX #2</span>
       </div>
     </div>
   </footer>
-
-  <!-- Update Detail Modal -->
-  <div
-    class="modal-backdrop"
-    id="updateModal"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="modalTitle"
-    aria-hidden="true"
-  >
-    <div class="modal-dialog">
-      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-          <line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" />
-        </svg>
-      </button>
-      <div class="update-meta">
-        <span class="update-tag" id="modalTag"></span>
-        <span class="update-date" id="modalDate"></span>
-      </div>
-      <h3 id="modalTitle"></h3>
-      <div class="modal-body" id="modalBody"></div>
-      <div class="modal-footer">
-        <a id="modalExtLink" href="https://farther.org/" target="_blank" rel="noopener noreferrer" class="btn btn-dark">
-          View on farther.org ↗
-        </a>
-      </div>
-    </div>
-  </div>
 
   <script src="app.js"></script>
 </body>

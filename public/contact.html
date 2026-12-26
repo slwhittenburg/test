@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — FARTHER Institute</title>
+  <meta
+    name="description"
+    content="Contact the FARTHER Institute in Missoula, Montana — 1121 E Broadway BOX #2, Missoula, MT 59802, scott@FARTHER.org."
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2314281d'/%3E%3Cpath d='M32 13L20 31h7l-9 13h28l-9-13h7L32 13z' fill='%2388ad96'/%3E%3Crect x='30' y='44' width='4' height='8' fill='%23c1833c'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="FARTHER Institute home">
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="22" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.5" />
+          <circle cx="24" cy="24" r="18" fill="#466c55" fill-opacity="0.22" />
+          <path d="M24 10L15.5 23.5H20.5L13.5 33.5H34.5L27.5 23.5H32.5L24 10Z" fill="#7ba48b" />
+          <rect x="22.7" y="33.5" width="2.6" height="5.5" rx="1" fill="#c1833c" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">FARTHER</span>
+          <span class="brand-sub">Institute</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="mission.html">Mission</a></li>
+          <li><a href="technologies.html">Technologies</a></li>
+          <li><a href="ridr.html">RIDR Initiative</a></li>
+          <li><a href="partners.html">Partners</a></li>
+          <li><a href="updates.html">Updates</a></li>
+          <li><a href="contact.html" class="nav-cta is-active" aria-current="page">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="7" x2="21" y2="7" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="17" x2="21" y2="17" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="mission.html">Mission</a></li>
+      <li><a href="technologies.html">Technologies</a></li>
+      <li><a href="ridr.html">RIDR Initiative</a></li>
+      <li><a href="partners.html">Partners</a></li>
+      <li><a href="updates.html">Updates</a></li>
+      <li><a href="contact.html" class="is-active" aria-current="page">Contact Us</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <section class="page-hero" aria-labelledby="page-heading">
+      <svg class="ridr-bg-pattern" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
+        <g fill="none" stroke="#ffffff" stroke-width="1">
+          <path d="M0 90 Q 360 20 720 110 T 1440 80" />
+          <path d="M0 200 Q 360 130 720 220 T 1440 190" />
+          <path d="M0 310 Q 360 240 720 330 T 1440 300" />
+        </g>
+      </svg>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Contact Us</span>
+        </nav>
+        <h1 id="page-heading">Build Resilience With the FARTHER Network</h1>
+        <p class="page-hero-lead">
+          Connect with our team in Missoula, Montana to discuss incubator support, partnerships,
+          grants, or research collaboration.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="contact-card-heading">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-left">
+            <span class="section-eyebrow">Get In Touch</span>
+            <h2 class="section-title" id="contact-card-heading">Start a Conversation</h2>
+            <p class="section-subtitle">
+              Whether you are a community practitioner launching a forest or rangeland enterprise,
+              a researcher advancing use-inspired technology, or a tribal, agency, or industry
+              partner—we welcome the conversation.
+            </p>
+
+            <div class="contact-actions">
+              <a href="mailto:scott@FARTHER.org?subject=FARTHER%20Institute%20Inquiry" class="btn btn-dark">
+                Email scott@FARTHER.org
+              </a>
+              <button type="button" class="btn btn-ghost" id="copyEmailBtn">
+                Copy Email Address
+              </button>
+            </div>
+            <div class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></div>
+          </div>
+
+          <div class="contact-right">
+            <ul class="contact-list">
+              <li class="contact-row">
+                <span class="contact-row-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" />
+                  </svg>
+                </span>
+                <div>
+                  <div class="contact-label">Mailing Address</div>
+                  <div class="contact-value">
+                    FARTHER<br />
+                    1121 E Broadway BOX #2<br />
+                    Missoula, MT 59802
+                  </div>
+                </div>
+              </li>
+
+              <li class="contact-row">
+                <span class="contact-row-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 7-10 6L2 7" />
+                  </svg>
+                </span>
+                <div>
+                  <div class="contact-label">Direct Contact</div>
+                  <div class="contact-value">
+                    Dr. Scott Whittenburg<br />
+                    <a href="mailto:scott@FARTHER.org">scott@FARTHER.org</a>
+                  </div>
+                </div>
+              </li>
+
+              <li class="contact-row">
+                <span class="contact-row-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10" /><line x1="2" y1="12" x2="22" y2="12" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                  </svg>
+                </span>
+                <div>
+                  <div class="contact-label">Official Site</div>
+                  <div class="contact-value">
+                    <a href="https://farther.org/" target="_blank" rel="noopener noreferrer">farther.org</a>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="index.html" class="brand">
+            <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <circle cx="24" cy="24" r="22" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.5" />
+              <circle cx="24" cy="24" r="18" fill="#466c55" fill-opacity="0.22" />
+              <path d="M24 10L15.5 23.5H20.5L13.5 33.5H34.5L27.5 23.5H32.5L24 10Z" fill="#7ba48b" />
+              <rect x="22.7" y="33.5" width="2.6" height="5.5" rx="1" fill="#c1833c" />
+            </svg>
+            <span class="brand-text">
+              <span class="brand-name">FARTHER</span>
+              <span class="brand-sub">Institute</span>
+            </span>
+          </a>
+          <p class="footer-desc">
+            Forest and Rangeland Technology Hub for Economic Resilience — a Missoula, Montana
+            non-profit societal incubator affiliated with the University of Montana.
+          </p>
+        </div>
+
+        <ul class="footer-nav" aria-label="Footer navigation">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="mission.html">Mission</a></li>
+          <li><a href="technologies.html">Technologies</a></li>
+          <li><a href="ridr.html">RIDR Initiative</a></li>
+          <li><a href="partners.html">Partners</a></li>
+          <li><a href="updates.html">Updates</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Copyright &copy; 2026 FARTHER Institute. All Rights Reserved.</span>
+        <span>Missoula, MT — 1121 E Broadway BOX #2</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
